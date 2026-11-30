@@ -139,6 +139,3 @@ Your original PDFs are never modified or deleted by this app. Removing a book on
 Contributing and licence
 
 Ideas and improvements are welcome. Open an issue or a pull request.
-
-<img width="927" height="937" alt="MyLibrary" src="https://github.com/user-attachments/assets/a85883e9-7ee8-4acd-abf9-a305a6974803" />
-
