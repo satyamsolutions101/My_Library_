@@ -18,7 +18,7 @@ Troubleshooting
 Privacy                                                                                                                                                                                                                                                       
 How it works                                                                                                                                                                                                                                                  
 
-Library.py is a single Python file. When you start it, it runs a small program on your own computer and opens the library in your web browser. The program does the work that a web page alone cannot do, such as opening your PDFs in your PDF app and opening the folder that holds a PDF.
+MyLibrary.py is a single Python file. When you start it, it runs a small program on your own computer and opens the library in your web browser. The program does the work that a web page alone cannot do, such as opening your PDFs in your PDF app and opening the folder that holds a PDF.
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
 # Prerequisites
