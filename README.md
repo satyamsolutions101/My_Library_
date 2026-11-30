@@ -1,6 +1,6 @@
 # 📚My_Library_
 
-An ashthetic offline way of storing your books PDF.
+# An ashthetic offline way of storing your books PDF.
 
 Your PDFs sit as book spines on wooden shelves in a cosy room, with a potted plant and a warm lamp. Click a book to open the PDF, drag books around, and let the app sort a whole folder of PDFs onto the right shelves for you.
 
