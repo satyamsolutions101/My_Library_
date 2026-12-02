@@ -5,7 +5,9 @@
 Your PDFs sit as book spines on wooden shelves in a cosy room, with a potted plant and a warm lamp. Click a book to open the PDF, drag books around, and let the app sort a whole folder of PDFs onto the right shelves for you.
 
 # No account, no internet and no tracking. All stays on your PC.
-<img width="927" height="937" alt="MyLibrary" src="https://github.com/user-attachments/assets/a85883e9-7ee8-4acd-abf9-a305a6974803" />
+<img width="927" height="937" alt="MyLibrary" src="https://github.com/user-attachments/assets/a85883e9-7ee8-4acd-abf9-a305a6974803" /> 
+
+
 
 • Contents                                                                                                                                                                                                                                                      
 • How it works                                                                                                                                                                                                                                                  
@@ -139,3 +141,5 @@ Your original PDFs are never modified or deleted by this app. Removing a book on
 Contributing and licence
 
 Ideas and improvements are welcome. Open an issue or a pull request.
+
+<img width="540" height="670" alt="MyLibrary" src="https://github.com/user-attachments/assets/db5c17aa-de95-49cb-b706-f528ae2f05cc" />
